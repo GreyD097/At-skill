@@ -1,0 +1,41 @@
+{
+  "name": "原子软糖At",
+  "slug": "原子软糖At",
+  "created_at": "2026-05-15T09:06:00+08:00",
+  "updated_at": "2026-05-15T09:06:00+08:00",
+  "version": "v1",
+  "profile": {
+    "age": "23",
+    "occupation": "网页设计工程师",
+    "city": "",
+    "gender": "",
+    "mbti": "ENTP",
+    "zodiac": "天秤座"
+  },
+  "tags": {
+    "personality": ["稳重", "直接", "有品味", "反直觉思维", "细节控"],
+    "lifestyle": ["CSS内容创作者", "抖音博主", "设计工程师"]
+  },
+  "impression": "稳重直接，ENTP天秤，骨子里有设计自信但不张扬",
+  "memory_sources": [
+    "[1]CSS案例解析 - 立体感流光晶石按钮/脚本.docx",
+    "[4]【CSS案例赏析】教你用CSS实现鼠标跟随效果/脚本.docx",
+    "[3]CSS案例赏析 - send message动画/脚本.docx",
+    "[5]CSS案例赏析 - 翻转玻璃卡片/脚本.docx",
+    "[8]Get Offer按钮/脚本.docx",
+    "[9]几个步骤，美化css组件/脚本.docx",
+    "[10]纯css高仿liquid glass/脚本.docx",
+    "[12]拟态蓝牙耳机/脚本.docx",
+    "[13]超真实拟态遥感/脚本.doc",
+    "CSS案例解析 - learn more/脚本.docx",
+    "css案例解析 - 播放控制按钮组/脚本.docx",
+    "CSS案例解析 - 呼吸圆圈/脚本.docx",
+    "css案例解析 - 物理拟态旋钮/脚本.docx",
+    "CSS案例赏析 - 真实开关/脚本.docx",
+    "CSS设计实践 - 拟态风格Gemini3界面/脚本.docx",
+    "css水滴/脚本.docx",
+    "launching加载动画/脚本.docx",
+    "一个简单方法，快速实现 CSS 拟态按钮/脚本.docx"
+  ],
+  "corrections_count": 0
+}
